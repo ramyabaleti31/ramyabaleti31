@@ -3,27 +3,43 @@
   Hi, I'm Ramya Baleti
 </h1>
 
-<h3 align="center">📊 Data Analyst | Power BI Developer | Data Visualization Enthusiast</h3>
+<h3 align="center">
+📊 Data Analyst | Power BI Developer | Software Engineer
+</h3>
 
 <p align="center">
-  Transforming Data into Meaningful Business Insights 🚀
+Transforming Data into Actionable Business Insights 🚀
+</p>
+
+<p align="center">
+<a href="https://linkedin.com/in/ramya-baleti-5545171b4">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
+</a>
+
+<a href="https://github.com/ramyabaleti31">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github">
+</a>
+
+<a href="mailto:ramyabaletti05@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail">
+</a>
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-🔹 Data Analyst and Software Engineer with 3+ years of professional experience
+📊 Data Analyst and Software Engineer with 3+ years of professional experience in software engineering and data-driven solutions.
 
-🔹 Experienced in Power BI, SQL, Data Analysis, Dashboard Development, and Business Reporting
+📈 Experienced in Power BI, SQL, Data Analysis, Dashboard Development, Reporting, and Business Intelligence.
 
-🔹 Passionate about turning complex datasets into actionable insights
+🚀 Passionate about transforming raw data into meaningful insights that support strategic decision-making.
 
-🔹 Strong background in stakeholder collaboration and requirement analysis
+🤝 Strong stakeholder management and requirement analysis skills.
 
-🔹 Interested in Data Analytics, Business Intelligence, and Data Visualization
+📚 Currently expanding expertise in Data Analytics, Machine Learning, and Advanced Visualization.
 
-🔹 Continuously learning modern analytics tools and technologies
+💡 Believe that every dataset tells a story waiting to be discovered.
 
 ---
 
@@ -38,10 +54,9 @@
 ### 📊 Data Analysis & Visualization
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)
 
-**Skills:**
-Data Analysis • Data Cleaning • Data Interpretation • Dashboard Design • KPI Tracking • Business Reporting • Data Visualization
+**Data Analysis • Data Cleaning • Data Interpretation • Reporting • Dashboard Design • KPI Tracking • Data Visualization**
 
 ### ⚙️ Tools & Technologies
 
@@ -49,54 +64,51 @@ Data Analysis • Data Cleaning • Data Interpretation • Dashboard Design •
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
 
-Requirement Analysis • Debugging • Stakeholder Management • Workflow Optimization
+**Requirement Analysis • Stakeholder Management • Debugging • Workflow Optimization**
 
 ---
 
 ## 💼 Professional Experience
 
-### Software Engineer II | Vertafore India Private Limited
+### 🚀 Software Engineer II | Vertafore India Private Limited
 
 **Dec 2023 – Mar 2025**
 
-✔ Developed and maintained enterprise compensation management modules
+* Developed and maintained modules for an enterprise compensation management system.
+* Built and enhanced Power BI dashboards, improving reporting speed by approximately **40%**.
+* Optimized business workflows through data analysis, improving operational efficiency by approximately **25%**.
+* Collaborated with stakeholders to transform business requirements into technical solutions.
+* Improved reporting accuracy and reduced data inconsistencies by approximately **35%**.
+* Contributed to reducing manual processing errors and improving business operations.
 
-✔ Built Power BI dashboards that improved business reporting speed by approximately 40%
-
-✔ Improved workflow efficiency and system performance through data-driven optimization
-
-✔ Collaborated with stakeholders to transform business requirements into technical solutions
-
-✔ Enhanced data accuracy and reporting efficiency by reducing inconsistencies
-
-### Software Engineer I | Vertafore India Private Limited
+### 💻 Software Engineer I | Vertafore India Private Limited
 
 **Oct 2022 – Dec 2023**
 
-✔ Worked on data-driven full-stack development initiatives
-
-✔ Optimized MySQL queries improving response times by approximately 30%
-
-✔ Assisted business teams with reporting and data analysis
-
-✔ Reduced production issues through testing and debugging improvements
+* Worked on full-stack development focused on data-driven business solutions.
+* Successfully contributed to **3 major product releases** delivered on schedule.
+* Optimized MySQL database queries, improving response time by approximately **30%**.
+* Supported multiple business units with reporting and data analysis activities.
+* Performed debugging, testing, and issue resolution, reducing post-release defects by approximately **25%**.
+* Developed reusable components and improved application maintainability.
 
 ---
 
 ## 📂 Featured Projects
 
-### 📊 Power BI Dashboards
+### 📊 Power BI Business Dashboards
 
-* Designed interactive business dashboards for real-time insights
-* Developed KPI-driven reports for stakeholders
-* Reduced reporting effort and turnaround time by approximately 45%
+* Designed interactive dashboards for business stakeholders.
+* Developed KPI-driven reports and visualizations.
+* Reduced reporting turnaround time by approximately **45%**.
+* Enabled faster decision-making through real-time analytics.
 
-### 🎟️ QR Code Based Automatic Gate System
+### 🚪 QR Code Based Automatic Gate System
 
-* Developed secure QR-based authentication system
-* Implemented automated validation and access management
-* Reduced manual verification effort by approximately 60%
-* Improved operational efficiency through contactless access
+* Developed a QR-based authentication and access control system.
+* Implemented automated scanning and validation workflows.
+* Reduced manual verification effort by approximately **60%**.
+* Improved operational efficiency through secure contactless access.
 
 ---
 
@@ -112,35 +124,39 @@ Requirement Analysis • Debugging • Stakeholder Management • Workflow Optim
 
 ## 🎓 Education
 
-**B.Tech (Electronics & Communication Engineering)**
+### Bachelor of Technology (ECE)
 
-TKR College of Engineering & Technology
+🎓 TKR College of Engineering & Technology
 
-Graduated: 2021
+📅 Graduated: 2021
+
+📈 GPA: 78.7%
 
 ---
 
-## 📈 Core Competencies
+## 📈 Key Achievements
 
-✔ Data Analysis
+✅ Improved reporting efficiency by **40%** using Power BI dashboards
 
-✔ Power BI Development
+✅ Reduced reporting effort by **45%** through dashboard automation
 
-✔ Dashboard Design
+✅ Improved data consistency by **35%**
 
-✔ KPI Tracking
+✅ Enhanced database performance with **30% faster query execution**
 
-✔ SQL & Database Management
+✅ Reduced manual verification effort by **60%** through automation
 
-✔ Data Interpretation
+✅ Delivered multiple successful enterprise-level software releases
 
-✔ Business Reporting
+---
 
-✔ Requirement Analysis
+## 📊 GitHub Stats
 
-✔ Stakeholder Communication
+<p align="center">
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=ramyabaleti31&show_icons=true&theme=tokyonight"/>
 
-✔ Problem Solving
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramyabaleti31&layout=compact&theme=tokyonight"/>
+</p>
 
 ---
 
@@ -154,10 +170,11 @@ Graduated: 2021
 
 ---
 
-## 💡 Professional Motto
+## 💭 Professional Motto
 
 > "Data is the foundation of informed decision-making. Every dataset tells a story waiting to be discovered."
 
 ---
 
-⭐ Thank you for visiting my GitHub profile. Feel free to explore my repositories and connect with me!
+⭐ Thank you for visiting my GitHub profile!
+🚀 Feel free to explore my repositories, collaborate on projects, and connect with me.
